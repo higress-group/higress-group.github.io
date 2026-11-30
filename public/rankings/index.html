@@ -862,6 +862,42 @@
   window.addEventListener('resize',fitChart);fitChart();
 })();
 </script>
+<!-- 访问统计：百度统计（复用官网代码，榜单页覆盖 cn/io/ai）＋榜单自有 SLS 计数（全域名，数据归榜单方） -->
+<script>
+(function () {
+  var _hmt = window._hmt = window._hmt || [];
+  (function () {
+    if (["higress.cn", "higress.io", "higress.ai"].indexOf(window.location.hostname) === -1) { return; }
+    var hm = document.createElement("script");
+    hm.src = "https://hm.baidu.com/hm.js?4debd66ec73a32e236b30b46d219e2e3";
+    var s = document.getElementsByTagName("script")[0];
+    s.parentNode.insertBefore(hm, s);
+  })();
+
+  var dl = document.querySelector("a.data-download");
+  var m = dl && (dl.getAttribute("href") || "").match(/(\d{4}-\d{2})\.json/);
+  var issue = m ? m[1] : "unknown";
+  var base = "https://rankings.cn-hangzhou.log.aliyuncs.com/logstores/rankings/track_ua.gif?APIVersion=0.6.0";
+  function track(event, extra) {
+    try {
+      var img = new Image();
+      img.src = base + "&event=" + encodeURIComponent(event) +
+        "&domain=" + encodeURIComponent(window.location.hostname) +
+        "&path=" + encodeURIComponent(window.location.pathname) +
+        "&issue=" + encodeURIComponent(issue) +
+        (extra ? "&" + extra : "") +
+        "&t=" + Date.now() + "-" + Math.random().toString(36).slice(2, 8);
+    } catch (e) {}
+  }
+  track("pageview");
+  if (dl) {
+    dl.addEventListener("click", function () {
+      try { window._hmt.push(["_trackEvent", "rankings", "download", issue]); } catch (e) {}
+      track("download_click", "file=" + encodeURIComponent(issue + ".json"));
+    });
+  }
+})();
+</script>
 </body>
 
 </html>
