@@ -1,0 +1,3500 @@
+{
+  "schema_version": "1.0",
+  "title": "大模型流量榜",
+  "source_note": "基于阿里云 AI 网关（Higress 云上商业版）聚合统计",
+  "format_notes": {
+    "percent": "百分比以 0–100 表示，例如 16.8 表示 16.8%。",
+    "pp": "pp 表示百分点，不是相对增幅。",
+    "precision": "value 保留页面显示的数值精度，display 保留显示文字与末尾零；合计不另行补足到 100%。",
+    "bounds": "comparison 为 lt 时表示小于 upper_bound；value 为 null，不表示零。",
+    "scope": "仅收录页面明确标注的数值（含展开内容及提示）；不从图形坐标反推逐日数值。"
+  },
+  "models": {
+    "title": "大模型 Token 用量排行",
+    "definitions": {
+      "eligibility": "归并规则：版本快照、量化版本及别名（含 latest）按已确认的具体型号归并，不同参数规模不一概合并。入榜标准：模型用户数 ≥ 10 家，用户数按去重计算。「定制及未识别模型」合并统计、不参与排名，见表下说明。",
+      "token_share": "Token 占比 = 100% × 该模型本期 Token 总量 ÷ 入榜模型与「定制及未识别模型」的 Token 总量之和。「定制及未识别模型」计入分母但不参与排名。",
+      "share_change": "本期 Token 占比与上期之差，单位为百分点（pp）。",
+      "user_coverage": "用户覆盖率 = 100% × 调用该模型的去重用户数 ÷ 本期全站去重用户数。",
+      "user_coverage_change": "本期模型用户覆盖率减去上期，单位为百分点（pp）。"
+    },
+    "rows": [
+      {
+        "rank": 1,
+        "name": "DeepSeek-V4.1-Flash",
+        "previous_rank": 1,
+        "token_share": {
+          "value": 32.3,
+          "unit": "%",
+          "display": "32.3%"
+        },
+        "share_change": {
+          "value": 15.46,
+          "unit": "pp",
+          "display": "+15.46pp"
+        },
+        "user_coverage": {
+          "value": 46.3,
+          "unit": "%",
+          "display": "46.3%"
+        },
+        "user_coverage_change": {
+          "value": 5.47,
+          "unit": "pp",
+          "display": "+5.47pp"
+        }
+      },
+      {
+        "rank": 2,
+        "name": "GLM-5.3",
+        "previous_rank": 2,
+        "token_share": {
+          "value": 10.1,
+          "unit": "%",
+          "display": "10.1%"
+        },
+        "share_change": {
+          "value": -1.47,
+          "unit": "pp",
+          "display": "-1.47pp"
+        },
+        "user_coverage": {
+          "value": 24.4,
+          "unit": "%",
+          "display": "24.4%"
+        },
+        "user_coverage_change": {
+          "value": 4.45,
+          "unit": "pp",
+          "display": "+4.45pp"
+        }
+      },
+      {
+        "rank": 3,
+        "name": "DeepSeek-V4-Pro",
+        "previous_rank": 8,
+        "token_share": {
+          "value": 7.0,
+          "unit": "%",
+          "display": "7.0%"
+        },
+        "share_change": {
+          "value": 3.23,
+          "unit": "pp",
+          "display": "+3.23pp"
+        },
+        "user_coverage": {
+          "value": 32.9,
+          "unit": "%",
+          "display": "32.9%"
+        },
+        "user_coverage_change": {
+          "value": 1.36,
+          "unit": "pp",
+          "display": "+1.36pp"
+        }
+      },
+      {
+        "rank": 4,
+        "name": "Qwen3.7-Flash",
+        "previous_rank": 3,
+        "token_share": {
+          "value": 5.1,
+          "unit": "%",
+          "display": "5.1%"
+        },
+        "share_change": {
+          "value": -4.55,
+          "unit": "pp",
+          "display": "-4.55pp"
+        },
+        "user_coverage": {
+          "value": 19.4,
+          "unit": "%",
+          "display": "19.4%"
+        },
+        "user_coverage_change": {
+          "value": 0.76,
+          "unit": "pp",
+          "display": "+0.76pp"
+        }
+      },
+      {
+        "rank": 5,
+        "name": "Qwen3.7-Plus",
+        "previous_rank": 6,
+        "token_share": {
+          "value": 4.9,
+          "unit": "%",
+          "display": "4.9%"
+        },
+        "share_change": {
+          "value": -1.78,
+          "unit": "pp",
+          "display": "-1.78pp"
+        },
+        "user_coverage": {
+          "value": 33.3,
+          "unit": "%",
+          "display": "33.3%"
+        },
+        "user_coverage_change": {
+          "value": -2.16,
+          "unit": "pp",
+          "display": "-2.16pp"
+        }
+      },
+      {
+        "rank": 6,
+        "name": "Qwen3.8-Flash",
+        "previous_rank": 7,
+        "token_share": {
+          "value": 4.9,
+          "unit": "%",
+          "display": "4.9%"
+        },
+        "share_change": {
+          "value": 0.16,
+          "unit": "pp",
+          "display": "+0.16pp"
+        },
+        "user_coverage": {
+          "value": 38.4,
+          "unit": "%",
+          "display": "38.4%"
+        },
+        "user_coverage_change": {
+          "value": 5.56,
+          "unit": "pp",
+          "display": "+5.56pp"
+        }
+      },
+      {
+        "rank": 7,
+        "name": "GLM-5.2",
+        "previous_rank": 5,
+        "token_share": {
+          "value": 2.4,
+          "unit": "%",
+          "display": "2.4%"
+        },
+        "share_change": {
+          "value": -5.4,
+          "unit": "pp",
+          "display": "-5.40pp"
+        },
+        "user_coverage": {
+          "value": 20.0,
+          "unit": "%",
+          "display": "20.0%"
+        },
+        "user_coverage_change": {
+          "value": -1.54,
+          "unit": "pp",
+          "display": "-1.54pp"
+        }
+      },
+      {
+        "rank": 8,
+        "name": "Qwen3.8-Max",
+        "previous_rank": 9,
+        "token_share": {
+          "value": 2.1,
+          "unit": "%",
+          "display": "2.1%"
+        },
+        "share_change": {
+          "value": -1.21,
+          "unit": "pp",
+          "display": "-1.21pp"
+        },
+        "user_coverage": {
+          "value": 39.2,
+          "unit": "%",
+          "display": "39.2%"
+        },
+        "user_coverage_change": {
+          "value": 2.55,
+          "unit": "pp",
+          "display": "+2.55pp"
+        }
+      },
+      {
+        "rank": 9,
+        "name": "DeepSeek-V4-Flash",
+        "previous_rank": 4,
+        "token_share": {
+          "value": 1.9,
+          "unit": "%",
+          "display": "1.9%"
+        },
+        "share_change": {
+          "value": -7.66,
+          "unit": "pp",
+          "display": "-7.66pp"
+        },
+        "user_coverage": {
+          "value": 22.4,
+          "unit": "%",
+          "display": "22.4%"
+        },
+        "user_coverage_change": {
+          "value": -7.94,
+          "unit": "pp",
+          "display": "-7.94pp"
+        }
+      },
+      {
+        "rank": 10,
+        "name": "GLM-5.3-Flash",
+        "previous_rank": 10,
+        "token_share": {
+          "value": 0.9,
+          "unit": "%",
+          "display": "0.9%"
+        },
+        "share_change": {
+          "value": -0.13,
+          "unit": "pp",
+          "display": "-0.13pp"
+        },
+        "user_coverage": {
+          "value": 12.7,
+          "unit": "%",
+          "display": "12.7%"
+        },
+        "user_coverage_change": {
+          "value": 0.1,
+          "unit": "pp",
+          "display": "+0.10pp"
+        }
+      },
+      {
+        "rank": 11,
+        "name": "GPT-6.1 Sol",
+        "previous_rank": 21,
+        "token_share": {
+          "value": 0.6,
+          "unit": "%",
+          "display": "0.6%"
+        },
+        "share_change": {
+          "value": 0.21,
+          "unit": "pp",
+          "display": "+0.21pp"
+        },
+        "user_coverage": {
+          "value": 11.0,
+          "unit": "%",
+          "display": "11.0%"
+        },
+        "user_coverage_change": {
+          "value": 0.33,
+          "unit": "pp",
+          "display": "+0.33pp"
+        }
+      },
+      {
+        "rank": 12,
+        "name": "Qwen3.5-Plus",
+        "previous_rank": 11,
+        "token_share": {
+          "value": 0.5,
+          "unit": "%",
+          "display": "0.5%"
+        },
+        "share_change": {
+          "value": -0.37,
+          "unit": "pp",
+          "display": "-0.37pp"
+        },
+        "user_coverage": {
+          "value": 14.1,
+          "unit": "%",
+          "display": "14.1%"
+        },
+        "user_coverage_change": {
+          "value": -1.17,
+          "unit": "pp",
+          "display": "-1.17pp"
+        }
+      },
+      {
+        "rank": 13,
+        "name": "GPT-6 Luna",
+        "previous_rank": 28,
+        "token_share": {
+          "value": 0.3,
+          "unit": "%",
+          "display": "0.3%"
+        },
+        "share_change": {
+          "value": 0.08,
+          "unit": "pp",
+          "display": "+0.08pp"
+        },
+        "user_coverage": {
+          "value": 9.7,
+          "unit": "%",
+          "display": "9.7%"
+        },
+        "user_coverage_change": {
+          "value": -0.5,
+          "unit": "pp",
+          "display": "-0.50pp"
+        }
+      },
+      {
+        "rank": 14,
+        "name": "Claude Opus 5.5",
+        "previous_rank": 25,
+        "token_share": {
+          "value": 0.3,
+          "unit": "%",
+          "display": "0.3%"
+        },
+        "share_change": {
+          "value": 0.0,
+          "unit": "pp",
+          "display": "+0.00pp"
+        },
+        "user_coverage": {
+          "value": 4.8,
+          "unit": "%",
+          "display": "4.8%"
+        },
+        "user_coverage_change": {
+          "value": 0.54,
+          "unit": "pp",
+          "display": "+0.54pp"
+        }
+      },
+      {
+        "rank": 15,
+        "name": "Qwen3.5-Flash",
+        "previous_rank": 17,
+        "token_share": {
+          "value": 0.3,
+          "unit": "%",
+          "display": "0.3%"
+        },
+        "share_change": {
+          "value": -0.18,
+          "unit": "pp",
+          "display": "-0.18pp"
+        },
+        "user_coverage": {
+          "value": 10.2,
+          "unit": "%",
+          "display": "10.2%"
+        },
+        "user_coverage_change": {
+          "value": 0.01,
+          "unit": "pp",
+          "display": "+0.01pp"
+        }
+      },
+      {
+        "rank": 16,
+        "name": "Qwen3.5-35B-A3B",
+        "previous_rank": 15,
+        "token_share": {
+          "value": 0.3,
+          "unit": "%",
+          "display": "0.3%"
+        },
+        "share_change": {
+          "value": -0.25,
+          "unit": "pp",
+          "display": "-0.25pp"
+        },
+        "user_coverage": {
+          "value": 1.9,
+          "unit": "%",
+          "display": "1.9%"
+        },
+        "user_coverage_change": {
+          "value": -0.24,
+          "unit": "pp",
+          "display": "-0.24pp"
+        }
+      },
+      {
+        "rank": 17,
+        "name": "Qwen-Flash",
+        "previous_rank": 16,
+        "token_share": {
+          "value": 0.2,
+          "unit": "%",
+          "display": "0.2%"
+        },
+        "share_change": {
+          "value": -0.2,
+          "unit": "pp",
+          "display": "-0.20pp"
+        },
+        "user_coverage": {
+          "value": 11.2,
+          "unit": "%",
+          "display": "11.2%"
+        },
+        "user_coverage_change": {
+          "value": 1.38,
+          "unit": "pp",
+          "display": "+1.38pp"
+        }
+      },
+      {
+        "rank": 18,
+        "name": "Kimi K3",
+        "previous_rank": 14,
+        "token_share": {
+          "value": 0.2,
+          "unit": "%",
+          "display": "0.2%"
+        },
+        "share_change": {
+          "value": -0.28,
+          "unit": "pp",
+          "display": "-0.28pp"
+        },
+        "user_coverage": {
+          "value": 17.1,
+          "unit": "%",
+          "display": "17.1%"
+        },
+        "user_coverage_change": {
+          "value": -1.45,
+          "unit": "pp",
+          "display": "-1.45pp"
+        }
+      },
+      {
+        "rank": 19,
+        "name": "Qwen3.6-Plus",
+        "previous_rank": 12,
+        "token_share": {
+          "value": 0.2,
+          "unit": "%",
+          "display": "0.2%"
+        },
+        "share_change": {
+          "value": -0.45,
+          "unit": "pp",
+          "display": "-0.45pp"
+        },
+        "user_coverage": {
+          "value": 21.7,
+          "unit": "%",
+          "display": "21.7%"
+        },
+        "user_coverage_change": {
+          "value": -1.25,
+          "unit": "pp",
+          "display": "-1.25pp"
+        }
+      },
+      {
+        "rank": 20,
+        "name": "Qwen3.8-27B",
+        "previous_rank": 27,
+        "token_share": {
+          "value": 0.2,
+          "unit": "%",
+          "display": "0.2%"
+        },
+        "share_change": {
+          "value": -0.06,
+          "unit": "pp",
+          "display": "-0.06pp"
+        },
+        "user_coverage": {
+          "value": 6.5,
+          "unit": "%",
+          "display": "6.5%"
+        },
+        "user_coverage_change": {
+          "value": 0.66,
+          "unit": "pp",
+          "display": "+0.66pp"
+        }
+      }
+    ],
+    "remaining_ranked_models": {
+      "after_rank": 20,
+      "model_count": 75,
+      "token_share": {
+        "value": 2.4,
+        "unit": "%",
+        "display": "2.4%"
+      }
+    },
+    "growth": {
+      "definition": "按占比变化（pp）从高到低排序。上期无记录的模型单列在下方。",
+      "eligibility": "入榜门槛：两期 Token 占比均 ≥ 0.1%",
+      "rows": [
+        {
+          "name": "DeepSeek-V4.1-Flash",
+          "main_rank": 1,
+          "share_change": {
+            "value": 15.46,
+            "unit": "pp",
+            "display": "+15.46pp"
+          },
+          "previous_token_share": {
+            "value": 16.8,
+            "unit": "%",
+            "display": "16.8%"
+          },
+          "current_token_share": {
+            "value": 32.3,
+            "unit": "%",
+            "display": "32.3%"
+          }
+        },
+        {
+          "name": "DeepSeek-V4-Pro",
+          "main_rank": 3,
+          "share_change": {
+            "value": 3.23,
+            "unit": "pp",
+            "display": "+3.23pp"
+          },
+          "previous_token_share": {
+            "value": 3.8,
+            "unit": "%",
+            "display": "3.8%"
+          },
+          "current_token_share": {
+            "value": 7.0,
+            "unit": "%",
+            "display": "7.0%"
+          }
+        },
+        {
+          "name": "GPT-6.1 Sol",
+          "main_rank": 11,
+          "share_change": {
+            "value": 0.21,
+            "unit": "pp",
+            "display": "+0.21pp"
+          },
+          "previous_token_share": {
+            "value": 0.4,
+            "unit": "%",
+            "display": "0.4%"
+          },
+          "current_token_share": {
+            "value": 0.6,
+            "unit": "%",
+            "display": "0.6%"
+          }
+        },
+        {
+          "name": "Qwen3.8-Flash",
+          "main_rank": 6,
+          "share_change": {
+            "value": 0.16,
+            "unit": "pp",
+            "display": "+0.16pp"
+          },
+          "previous_token_share": {
+            "value": 4.7,
+            "unit": "%",
+            "display": "4.7%"
+          },
+          "current_token_share": {
+            "value": 4.9,
+            "unit": "%",
+            "display": "4.9%"
+          }
+        },
+        {
+          "name": "GPT-6 Luna",
+          "main_rank": 13,
+          "share_change": {
+            "value": 0.08,
+            "unit": "pp",
+            "display": "+0.08pp"
+          },
+          "previous_token_share": {
+            "value": 0.2,
+            "unit": "%",
+            "display": "0.2%"
+          },
+          "current_token_share": {
+            "value": 0.3,
+            "unit": "%",
+            "display": "0.3%"
+          }
+        }
+      ]
+    },
+    "newly_observed": {
+      "note": "本期新出现模型（上期无记录，不参与涨幅排序）",
+      "rows": [
+        {
+          "name": "GLM-5.3-Prime",
+          "token_share": {
+            "value": 0.06,
+            "unit": "%",
+            "display": "0.06%"
+          }
+        },
+        {
+          "name": "Claude Fable 5",
+          "token_share": {
+            "value": null,
+            "upper_bound": 0.01,
+            "comparison": "lt",
+            "unit": "%",
+            "display": "<0.01%"
+          }
+        },
+        {
+          "name": "Gemini Nano Banana 2.1",
+          "token_share": {
+            "value": null,
+            "upper_bound": 0.01,
+            "comparison": "lt",
+            "unit": "%",
+            "display": "<0.01%"
+          }
+        },
+        {
+          "name": "Qwen-MT-Flash",
+          "token_share": {
+            "value": null,
+            "upper_bound": 0.01,
+            "comparison": "lt",
+            "unit": "%",
+            "display": "<0.01%"
+          }
+        },
+        {
+          "name": "Qwen-MT-Plus",
+          "token_share": {
+            "value": null,
+            "upper_bound": 0.01,
+            "comparison": "lt",
+            "unit": "%",
+            "display": "<0.01%"
+          }
+        },
+        {
+          "name": "Qwen3.5-Omni-Flash",
+          "token_share": {
+            "value": null,
+            "upper_bound": 0.01,
+            "comparison": "lt",
+            "unit": "%",
+            "display": "<0.01%"
+          }
+        },
+        {
+          "name": "GPT-5",
+          "token_share": {
+            "value": null,
+            "upper_bound": 0.01,
+            "comparison": "lt",
+            "unit": "%",
+            "display": "<0.01%"
+          }
+        }
+      ]
+    },
+    "custom_and_unrecognized": {
+      "note": "关于「定制及未识别模型」：定制及未能对应已知型号的模型名称合并统计，不参与本榜排名，本期 Token 占比 22.9%。",
+      "token_share": {
+        "value": 22.9,
+        "unit": "%",
+        "display": "22.9%"
+      }
+    },
+    "user_coverage_rows": [
+      {
+        "rank": 1,
+        "name": "DeepSeek-V4.1-Flash",
+        "previous_rank": 1,
+        "token_share": {
+          "value": 32.3,
+          "unit": "%",
+          "display": "32.3%"
+        },
+        "share_change": {
+          "value": 15.46,
+          "unit": "pp",
+          "display": "+15.46pp"
+        },
+        "user_coverage": {
+          "value": 46.3,
+          "unit": "%",
+          "display": "46.3%"
+        },
+        "user_coverage_change": {
+          "value": 5.47,
+          "unit": "pp",
+          "display": "+5.47pp"
+        }
+      },
+      {
+        "rank": 2,
+        "name": "Qwen3.8-Max",
+        "previous_rank": 2,
+        "token_share": {
+          "value": 2.1,
+          "unit": "%",
+          "display": "2.1%"
+        },
+        "share_change": {
+          "value": -1.21,
+          "unit": "pp",
+          "display": "-1.21pp"
+        },
+        "user_coverage": {
+          "value": 39.2,
+          "unit": "%",
+          "display": "39.2%"
+        },
+        "user_coverage_change": {
+          "value": 2.55,
+          "unit": "pp",
+          "display": "+2.55pp"
+        }
+      },
+      {
+        "rank": 3,
+        "name": "Qwen3.8-Flash",
+        "previous_rank": 4,
+        "token_share": {
+          "value": 4.9,
+          "unit": "%",
+          "display": "4.9%"
+        },
+        "share_change": {
+          "value": 0.16,
+          "unit": "pp",
+          "display": "+0.16pp"
+        },
+        "user_coverage": {
+          "value": 38.4,
+          "unit": "%",
+          "display": "38.4%"
+        },
+        "user_coverage_change": {
+          "value": 5.56,
+          "unit": "pp",
+          "display": "+5.56pp"
+        }
+      },
+      {
+        "rank": 4,
+        "name": "Qwen3.7-Plus",
+        "previous_rank": 3,
+        "token_share": {
+          "value": 4.9,
+          "unit": "%",
+          "display": "4.9%"
+        },
+        "share_change": {
+          "value": -1.78,
+          "unit": "pp",
+          "display": "-1.78pp"
+        },
+        "user_coverage": {
+          "value": 33.3,
+          "unit": "%",
+          "display": "33.3%"
+        },
+        "user_coverage_change": {
+          "value": -2.16,
+          "unit": "pp",
+          "display": "-2.16pp"
+        }
+      },
+      {
+        "rank": 5,
+        "name": "DeepSeek-V4-Pro",
+        "previous_rank": 5,
+        "token_share": {
+          "value": 7.0,
+          "unit": "%",
+          "display": "7.0%"
+        },
+        "share_change": {
+          "value": 3.23,
+          "unit": "pp",
+          "display": "+3.23pp"
+        },
+        "user_coverage": {
+          "value": 32.9,
+          "unit": "%",
+          "display": "32.9%"
+        },
+        "user_coverage_change": {
+          "value": 1.36,
+          "unit": "pp",
+          "display": "+1.36pp"
+        }
+      },
+      {
+        "rank": 6,
+        "name": "GLM-5.3",
+        "previous_rank": 10,
+        "token_share": {
+          "value": 10.1,
+          "unit": "%",
+          "display": "10.1%"
+        },
+        "share_change": {
+          "value": -1.47,
+          "unit": "pp",
+          "display": "-1.47pp"
+        },
+        "user_coverage": {
+          "value": 24.4,
+          "unit": "%",
+          "display": "24.4%"
+        },
+        "user_coverage_change": {
+          "value": 4.45,
+          "unit": "pp",
+          "display": "+4.45pp"
+        }
+      },
+      {
+        "rank": 7,
+        "name": "Qwen3.7-Max",
+        "previous_rank": 7,
+        "token_share": {
+          "value": 0.1,
+          "unit": "%",
+          "display": "0.1%"
+        },
+        "share_change": {
+          "value": -0.16,
+          "unit": "pp",
+          "display": "-0.16pp"
+        },
+        "user_coverage": {
+          "value": 23.3,
+          "unit": "%",
+          "display": "23.3%"
+        },
+        "user_coverage_change": {
+          "value": -0.78,
+          "unit": "pp",
+          "display": "-0.78pp"
+        }
+      },
+      {
+        "rank": 8,
+        "name": "DeepSeek-V4-Flash",
+        "previous_rank": 6,
+        "token_share": {
+          "value": 1.9,
+          "unit": "%",
+          "display": "1.9%"
+        },
+        "share_change": {
+          "value": -7.66,
+          "unit": "pp",
+          "display": "-7.66pp"
+        },
+        "user_coverage": {
+          "value": 22.4,
+          "unit": "%",
+          "display": "22.4%"
+        },
+        "user_coverage_change": {
+          "value": -7.94,
+          "unit": "pp",
+          "display": "-7.94pp"
+        }
+      },
+      {
+        "rank": 9,
+        "name": "Qwen3.6-Plus",
+        "previous_rank": 8,
+        "token_share": {
+          "value": 0.2,
+          "unit": "%",
+          "display": "0.2%"
+        },
+        "share_change": {
+          "value": -0.45,
+          "unit": "pp",
+          "display": "-0.45pp"
+        },
+        "user_coverage": {
+          "value": 21.7,
+          "unit": "%",
+          "display": "21.7%"
+        },
+        "user_coverage_change": {
+          "value": -1.25,
+          "unit": "pp",
+          "display": "-1.25pp"
+        }
+      },
+      {
+        "rank": 10,
+        "name": "GLM-5.2",
+        "previous_rank": 9,
+        "token_share": {
+          "value": 2.4,
+          "unit": "%",
+          "display": "2.4%"
+        },
+        "share_change": {
+          "value": -5.4,
+          "unit": "pp",
+          "display": "-5.40pp"
+        },
+        "user_coverage": {
+          "value": 20.0,
+          "unit": "%",
+          "display": "20.0%"
+        },
+        "user_coverage_change": {
+          "value": -1.54,
+          "unit": "pp",
+          "display": "-1.54pp"
+        }
+      },
+      {
+        "rank": 11,
+        "name": "Qwen3.7-Flash",
+        "previous_rank": 12,
+        "token_share": {
+          "value": 5.1,
+          "unit": "%",
+          "display": "5.1%"
+        },
+        "share_change": {
+          "value": -4.55,
+          "unit": "pp",
+          "display": "-4.55pp"
+        },
+        "user_coverage": {
+          "value": 19.4,
+          "unit": "%",
+          "display": "19.4%"
+        },
+        "user_coverage_change": {
+          "value": 0.76,
+          "unit": "pp",
+          "display": "+0.76pp"
+        }
+      },
+      {
+        "rank": 12,
+        "name": "Qwen-Plus",
+        "previous_rank": 11,
+        "token_share": {
+          "value": 0.2,
+          "unit": "%",
+          "display": "0.2%"
+        },
+        "share_change": {
+          "value": -0.17,
+          "unit": "pp",
+          "display": "-0.17pp"
+        },
+        "user_coverage": {
+          "value": 18.8,
+          "unit": "%",
+          "display": "18.8%"
+        },
+        "user_coverage_change": {
+          "value": 0.07,
+          "unit": "pp",
+          "display": "+0.07pp"
+        }
+      },
+      {
+        "rank": 13,
+        "name": "Qwen-Max",
+        "previous_rank": 14,
+        "token_share": {
+          "value": 0.0,
+          "unit": "%",
+          "display": "0.0%"
+        },
+        "share_change": {
+          "value": 0.0,
+          "unit": "pp",
+          "display": "+0.00pp"
+        },
+        "user_coverage": {
+          "value": 17.8,
+          "unit": "%",
+          "display": "17.8%"
+        },
+        "user_coverage_change": {
+          "value": -0.24,
+          "unit": "pp",
+          "display": "-0.24pp"
+        }
+      },
+      {
+        "rank": 14,
+        "name": "Kimi K3",
+        "previous_rank": 13,
+        "token_share": {
+          "value": 0.2,
+          "unit": "%",
+          "display": "0.2%"
+        },
+        "share_change": {
+          "value": -0.28,
+          "unit": "pp",
+          "display": "-0.28pp"
+        },
+        "user_coverage": {
+          "value": 17.1,
+          "unit": "%",
+          "display": "17.1%"
+        },
+        "user_coverage_change": {
+          "value": -1.45,
+          "unit": "pp",
+          "display": "-1.45pp"
+        }
+      },
+      {
+        "rank": 15,
+        "name": "Qwen3.6-Flash",
+        "previous_rank": 15,
+        "token_share": {
+          "value": 0.1,
+          "unit": "%",
+          "display": "0.1%"
+        },
+        "share_change": {
+          "value": -0.06,
+          "unit": "pp",
+          "display": "-0.06pp"
+        },
+        "user_coverage": {
+          "value": 16.0,
+          "unit": "%",
+          "display": "16.0%"
+        },
+        "user_coverage_change": {
+          "value": -0.71,
+          "unit": "pp",
+          "display": "-0.71pp"
+        }
+      },
+      {
+        "rank": 16,
+        "name": "Qwen3.5-Plus",
+        "previous_rank": 16,
+        "token_share": {
+          "value": 0.5,
+          "unit": "%",
+          "display": "0.5%"
+        },
+        "share_change": {
+          "value": -0.37,
+          "unit": "pp",
+          "display": "-0.37pp"
+        },
+        "user_coverage": {
+          "value": 14.1,
+          "unit": "%",
+          "display": "14.1%"
+        },
+        "user_coverage_change": {
+          "value": -1.17,
+          "unit": "pp",
+          "display": "-1.17pp"
+        }
+      },
+      {
+        "rank": 17,
+        "name": "GLM-5.3-Flash",
+        "previous_rank": 17,
+        "token_share": {
+          "value": 0.9,
+          "unit": "%",
+          "display": "0.9%"
+        },
+        "share_change": {
+          "value": -0.13,
+          "unit": "pp",
+          "display": "-0.13pp"
+        },
+        "user_coverage": {
+          "value": 12.7,
+          "unit": "%",
+          "display": "12.7%"
+        },
+        "user_coverage_change": {
+          "value": 0.1,
+          "unit": "pp",
+          "display": "+0.10pp"
+        }
+      },
+      {
+        "rank": 18,
+        "name": "Qwen3-VL-Plus",
+        "previous_rank": 19,
+        "token_share": {
+          "value": 0.0,
+          "unit": "%",
+          "display": "0.0%"
+        },
+        "share_change": {
+          "value": -0.04,
+          "unit": "pp",
+          "display": "-0.04pp"
+        },
+        "user_coverage": {
+          "value": 12.2,
+          "unit": "%",
+          "display": "12.2%"
+        },
+        "user_coverage_change": {
+          "value": 0.65,
+          "unit": "pp",
+          "display": "+0.65pp"
+        }
+      },
+      {
+        "rank": 19,
+        "name": "GLM-5.1",
+        "previous_rank": 18,
+        "token_share": {
+          "value": 0.0,
+          "unit": "%",
+          "display": "0.0%"
+        },
+        "share_change": {
+          "value": -0.09,
+          "unit": "pp",
+          "display": "-0.09pp"
+        },
+        "user_coverage": {
+          "value": 11.7,
+          "unit": "%",
+          "display": "11.7%"
+        },
+        "user_coverage_change": {
+          "value": 0.14,
+          "unit": "pp",
+          "display": "+0.14pp"
+        }
+      },
+      {
+        "rank": 20,
+        "name": "Qwen-Flash",
+        "previous_rank": 23,
+        "token_share": {
+          "value": 0.2,
+          "unit": "%",
+          "display": "0.2%"
+        },
+        "share_change": {
+          "value": -0.2,
+          "unit": "pp",
+          "display": "-0.20pp"
+        },
+        "user_coverage": {
+          "value": 11.2,
+          "unit": "%",
+          "display": "11.2%"
+        },
+        "user_coverage_change": {
+          "value": 1.38,
+          "unit": "pp",
+          "display": "+1.38pp"
+        }
+      }
+    ]
+  },
+  "agents": {
+    "title": "Agent 产品与框架排行",
+    "definitions": {
+      "eligibility": "仅统计可识别的 Agent 产品与框架。收录门槛为去重用户数 ≥ 10 家且 Token 占比 ≥ 0.01%；未识别的调用不计入本榜。",
+      "token_share": "Token 用量占比 = 100% × 该对象的 Token 总量 ÷ 已收录对象的 Token 总量之和。各行占比在四舍五入前合计为 100%。",
+      "user_coverage": "用户覆盖率 = 100% × 通过该 Agent 发起调用的去重用户数 ÷ 对应样本期内的全站去重用户数。",
+      "average_dialogue_depth": "每次调用时，大模型收到的用户输入平均有多少条，包括携带的历史消息，部分工具结果也可能计入用户消息，不完全代表一个完整会话聊了多少轮。仅统计已记录且至少含1条用户消息的有效请求。",
+      "share_change": "本期 Agent Token 占比减去上期，单位为百分点（pp）。",
+      "user_coverage_change": "本期 Agent 用户覆盖率减去上期，单位为百分点（pp）。"
+    },
+    "rows": [
+      {
+        "rank": 1,
+        "name": "Claude Code",
+        "token_share": {
+          "value": 59.14,
+          "unit": "%",
+          "display": "59.14%"
+        },
+        "user_coverage": {
+          "value": 25.0,
+          "unit": "%",
+          "display": "25.0%"
+        },
+        "average_dialogue_depth": {
+          "value": 57.4,
+          "unit": "条",
+          "display": "57.4条"
+        },
+        "previous_rank": 1,
+        "share_change": {
+          "value": -2.43,
+          "unit": "pp",
+          "display": "-2.43pp"
+        },
+        "user_coverage_change": {
+          "value": 0.3,
+          "unit": "pp",
+          "display": "+0.30pp"
+        }
+      },
+      {
+        "rank": 2,
+        "name": "Codex",
+        "token_share": {
+          "value": 23.38,
+          "unit": "%",
+          "display": "23.38%"
+        },
+        "user_coverage": {
+          "value": 23.4,
+          "unit": "%",
+          "display": "23.4%"
+        },
+        "average_dialogue_depth": {
+          "value": 9.9,
+          "unit": "条",
+          "display": "9.9条"
+        },
+        "previous_rank": 2,
+        "share_change": {
+          "value": 3.19,
+          "unit": "pp",
+          "display": "+3.19pp"
+        },
+        "user_coverage_change": {
+          "value": 2.2,
+          "unit": "pp",
+          "display": "+2.20pp"
+        }
+      },
+      {
+        "rank": 3,
+        "name": "OpenCode",
+        "token_share": {
+          "value": 14.31,
+          "unit": "%",
+          "display": "14.31%"
+        },
+        "user_coverage": {
+          "value": 18.0,
+          "unit": "%",
+          "display": "18.0%"
+        },
+        "average_dialogue_depth": {
+          "value": 13.2,
+          "unit": "条",
+          "display": "13.2条"
+        },
+        "previous_rank": 3,
+        "share_change": {
+          "value": -0.96,
+          "unit": "pp",
+          "display": "-0.96pp"
+        },
+        "user_coverage_change": {
+          "value": 1.2,
+          "unit": "pp",
+          "display": "+1.20pp"
+        }
+      },
+      {
+        "rank": 4,
+        "name": "Spring AI",
+        "token_share": {
+          "value": 1.91,
+          "unit": "%",
+          "display": "1.91%"
+        },
+        "user_coverage": {
+          "value": 9.2,
+          "unit": "%",
+          "display": "9.2%"
+        },
+        "average_dialogue_depth": {
+          "value": 1.6,
+          "unit": "条",
+          "display": "1.6条"
+        },
+        "previous_rank": 4,
+        "share_change": {
+          "value": -0.07,
+          "unit": "pp",
+          "display": "-0.07pp"
+        },
+        "user_coverage_change": {
+          "value": -0.7,
+          "unit": "pp",
+          "display": "-0.70pp"
+        }
+      },
+      {
+        "rank": 5,
+        "name": "Qwen Code",
+        "token_share": {
+          "value": 0.73,
+          "unit": "%",
+          "display": "0.73%"
+        },
+        "user_coverage": {
+          "value": 4.4,
+          "unit": "%",
+          "display": "4.4%"
+        },
+        "average_dialogue_depth": {
+          "value": 11.3,
+          "unit": "条",
+          "display": "11.3条"
+        },
+        "previous_rank": 5,
+        "share_change": {
+          "value": 0.2,
+          "unit": "pp",
+          "display": "+0.20pp"
+        },
+        "user_coverage_change": {
+          "value": 0.5,
+          "unit": "pp",
+          "display": "+0.50pp"
+        }
+      },
+      {
+        "rank": 6,
+        "name": "Cursor",
+        "token_share": {
+          "value": 0.33,
+          "unit": "%",
+          "display": "0.33%"
+        },
+        "user_coverage": {
+          "value": 4.8,
+          "unit": "%",
+          "display": "4.8%"
+        },
+        "average_dialogue_depth": {
+          "value": 5.3,
+          "unit": "条",
+          "display": "5.3条"
+        },
+        "previous_rank": 6,
+        "share_change": {
+          "value": 0.06,
+          "unit": "pp",
+          "display": "+0.06pp"
+        },
+        "user_coverage_change": {
+          "value": 0.7,
+          "unit": "pp",
+          "display": "+0.70pp"
+        }
+      },
+      {
+        "rank": 7,
+        "name": "LangChain",
+        "token_share": {
+          "value": 0.2,
+          "unit": "%",
+          "display": "0.20%"
+        },
+        "user_coverage": {
+          "value": 11.9,
+          "unit": "%",
+          "display": "11.9%"
+        },
+        "average_dialogue_depth": {
+          "value": 2.6,
+          "unit": "条",
+          "display": "2.6条"
+        },
+        "previous_rank": 7,
+        "share_change": {
+          "value": 0.04,
+          "unit": "pp",
+          "display": "+0.04pp"
+        },
+        "user_coverage_change": {
+          "value": 1.1,
+          "unit": "pp",
+          "display": "+1.10pp"
+        }
+      }
+    ],
+    "not_included_count": 1,
+    "not_included_note": "本期另有 1 项未达到收录门槛：去重用户数不足 10 家，或 Token 占比低于 0.01%。",
+    "model_composition": {
+      "title": "Agent 模型构成",
+      "rows": [
+        {
+          "name": "Claude Code",
+          "segments": [
+            {
+              "name": "DeepSeek-V4.1-Flash",
+              "share": {
+                "value": 31.3,
+                "unit": "%",
+                "display": "31.30%"
+              }
+            },
+            {
+              "name": "Qwen3.8-Flash",
+              "share": {
+                "value": 17.8,
+                "unit": "%",
+                "display": "17.80%"
+              }
+            },
+            {
+              "name": "GLM-5.3",
+              "share": {
+                "value": 9.9,
+                "unit": "%",
+                "display": "9.90%"
+              }
+            },
+            {
+              "name": "DeepSeek-V4-Flash",
+              "share": {
+                "value": 8.1,
+                "unit": "%",
+                "display": "8.10%"
+              }
+            },
+            {
+              "name": "其他（含未识别及未公开模型）",
+              "share": {
+                "value": 32.9,
+                "unit": "%",
+                "display": "32.90%"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Codex",
+          "segments": [
+            {
+              "name": "DeepSeek-V4.1-Flash",
+              "share": {
+                "value": 36.3,
+                "unit": "%",
+                "display": "36.30%"
+              }
+            },
+            {
+              "name": "Qwen3.8-Max",
+              "share": {
+                "value": 23.6,
+                "unit": "%",
+                "display": "23.60%"
+              }
+            },
+            {
+              "name": "GPT-6.1 Sol",
+              "share": {
+                "value": 8.9,
+                "unit": "%",
+                "display": "8.90%"
+              }
+            },
+            {
+              "name": "GPT-6 Astra",
+              "share": {
+                "value": 4.2,
+                "unit": "%",
+                "display": "4.20%"
+              }
+            },
+            {
+              "name": "其他（含未识别及未公开模型）",
+              "share": {
+                "value": 27.0,
+                "unit": "%",
+                "display": "27.00%"
+              }
+            }
+          ]
+        },
+        {
+          "name": "OpenCode",
+          "segments": [
+            {
+              "name": "DeepSeek-V4.1-Flash",
+              "share": {
+                "value": 55.0,
+                "unit": "%",
+                "display": "55.00%"
+              }
+            },
+            {
+              "name": "Qwen3.8-Max",
+              "share": {
+                "value": 8.8,
+                "unit": "%",
+                "display": "8.80%"
+              }
+            },
+            {
+              "name": "GLM-5.3",
+              "share": {
+                "value": 6.9,
+                "unit": "%",
+                "display": "6.90%"
+              }
+            },
+            {
+              "name": "DeepSeek-V4-Flash",
+              "share": {
+                "value": 3.4,
+                "unit": "%",
+                "display": "3.40%"
+              }
+            },
+            {
+              "name": "其他（含未识别及未公开模型）",
+              "share": {
+                "value": 25.9,
+                "unit": "%",
+                "display": "25.90%"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Spring AI",
+          "segments": [
+            {
+              "name": "DeepSeek-V4.1-Flash",
+              "share": {
+                "value": 42.3,
+                "unit": "%",
+                "display": "42.30%"
+              }
+            },
+            {
+              "name": "Qwen3.7-Plus",
+              "share": {
+                "value": 12.6,
+                "unit": "%",
+                "display": "12.60%"
+              }
+            },
+            {
+              "name": "Qwen3.8-Flash",
+              "share": {
+                "value": 6.2,
+                "unit": "%",
+                "display": "6.20%"
+              }
+            },
+            {
+              "name": "DeepSeek-V4-Flash",
+              "share": {
+                "value": 2.0,
+                "unit": "%",
+                "display": "2.00%"
+              }
+            },
+            {
+              "name": "其他（含未识别及未公开模型）",
+              "share": {
+                "value": 36.9,
+                "unit": "%",
+                "display": "36.90%"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Qwen Code",
+          "segments": [
+            {
+              "name": "DeepSeek-V4.1-Flash",
+              "share": {
+                "value": 11.2,
+                "unit": "%",
+                "display": "11.20%"
+              }
+            },
+            {
+              "name": "其他（含未识别及未公开模型）",
+              "share": {
+                "value": 88.8,
+                "unit": "%",
+                "display": "88.80%"
+              }
+            }
+          ]
+        },
+        {
+          "name": "LangChain",
+          "segments": [
+            {
+              "name": "DeepSeek-V4.1-Flash",
+              "share": {
+                "value": 48.0,
+                "unit": "%",
+                "display": "48.00%"
+              }
+            },
+            {
+              "name": "DeepSeek-V4-Pro",
+              "share": {
+                "value": 18.4,
+                "unit": "%",
+                "display": "18.40%"
+              }
+            },
+            {
+              "name": "DeepSeek-V4-Flash",
+              "share": {
+                "value": 16.2,
+                "unit": "%",
+                "display": "16.20%"
+              }
+            },
+            {
+              "name": "Qwen3.7-Plus",
+              "share": {
+                "value": 1.6,
+                "unit": "%",
+                "display": "1.60%"
+              }
+            },
+            {
+              "name": "其他（含未识别及未公开模型）",
+              "share": {
+                "value": 15.8,
+                "unit": "%",
+                "display": "15.80%"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "usage": {
+    "sample_note": "「用户使用模型数量」为整期样本。",
+    "input_output_ratio": {
+      "definition": "输入输出比 = 全站输入 Token ÷ 全站输出 Token。输出含推理型模型的思维链 Token。折线为本期的逐日值。",
+      "sample": "全站",
+      "whole_period": {
+        "value": 46.8,
+        "unit": "比值（输出为1）",
+        "display": "46.8 : 1"
+      },
+      "highlight_points": [
+        {
+          "day": "2026-11-01",
+          "roles": [
+            "first"
+          ],
+          "ratio": {
+            "value": 33.1,
+            "unit": "比值（输出为1）",
+            "display": "33.1 : 1"
+          }
+        },
+        {
+          "day": "2026-11-17",
+          "roles": [
+            "minimum"
+          ],
+          "ratio": {
+            "value": 32.8,
+            "unit": "比值（输出为1）",
+            "display": "32.8 : 1"
+          }
+        },
+        {
+          "day": "2026-11-28",
+          "roles": [
+            "maximum"
+          ],
+          "ratio": {
+            "value": 73.2,
+            "unit": "比值（输出为1）",
+            "display": "73.2 : 1"
+          }
+        },
+        {
+          "day": "2026-11-29",
+          "roles": [
+            "last"
+          ],
+          "ratio": {
+            "value": 65.7,
+            "unit": "比值（输出为1）",
+            "display": "65.7 : 1"
+          }
+        }
+      ]
+    },
+    "cache": {
+      "definition": "缓存命中率 = 100% × 命中前缀缓存的输入 Token ÷ 全站输入 Token，两者均以对应样本期为准。这里按输入 Token 计算前缀缓存命中情况，不是按请求数计算的命中比例。分母包含不支持前缀缓存的模型。",
+      "sample": "全站",
+      "hit_rate": {
+        "value": 75.5,
+        "unit": "%",
+        "display": "75.5%"
+      }
+    },
+    "weekday_hour_token_share": {
+      "title": "日内 Token 分布（按星期）",
+      "definition": "各格占比 = 同一星期几各天「该小时 Token ÷ 当天全站 Token」的平均值，每行 24 格在四舍五入前合计 100%。按北京时间统计。",
+      "timezone": "Asia/Shanghai",
+      "cells": [
+        {
+          "weekday": "周一",
+          "hour": 0,
+          "share": {
+            "value": 1.9,
+            "unit": "%",
+            "display": "1.9%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 1,
+          "share": {
+            "value": 1.5,
+            "unit": "%",
+            "display": "1.5%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 2,
+          "share": {
+            "value": 1.3,
+            "unit": "%",
+            "display": "1.3%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 3,
+          "share": {
+            "value": 1.2,
+            "unit": "%",
+            "display": "1.2%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 4,
+          "share": {
+            "value": 1.1,
+            "unit": "%",
+            "display": "1.1%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 5,
+          "share": {
+            "value": 1.1,
+            "unit": "%",
+            "display": "1.1%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 6,
+          "share": {
+            "value": 1.3,
+            "unit": "%",
+            "display": "1.3%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 7,
+          "share": {
+            "value": 2.0,
+            "unit": "%",
+            "display": "2.0%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 8,
+          "share": {
+            "value": 4.3,
+            "unit": "%",
+            "display": "4.3%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 9,
+          "share": {
+            "value": 6.2,
+            "unit": "%",
+            "display": "6.2%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 10,
+          "share": {
+            "value": 7.0,
+            "unit": "%",
+            "display": "7.0%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 11,
+          "share": {
+            "value": 6.9,
+            "unit": "%",
+            "display": "6.9%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 12,
+          "share": {
+            "value": 4.1,
+            "unit": "%",
+            "display": "4.1%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 13,
+          "share": {
+            "value": 4.0,
+            "unit": "%",
+            "display": "4.0%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 14,
+          "share": {
+            "value": 6.3,
+            "unit": "%",
+            "display": "6.3%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 15,
+          "share": {
+            "value": 7.4,
+            "unit": "%",
+            "display": "7.4%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 16,
+          "share": {
+            "value": 7.4,
+            "unit": "%",
+            "display": "7.4%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 17,
+          "share": {
+            "value": 7.1,
+            "unit": "%",
+            "display": "7.1%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 18,
+          "share": {
+            "value": 5.9,
+            "unit": "%",
+            "display": "5.9%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 19,
+          "share": {
+            "value": 4.8,
+            "unit": "%",
+            "display": "4.8%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 20,
+          "share": {
+            "value": 5.1,
+            "unit": "%",
+            "display": "5.1%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 21,
+          "share": {
+            "value": 4.7,
+            "unit": "%",
+            "display": "4.7%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 22,
+          "share": {
+            "value": 4.2,
+            "unit": "%",
+            "display": "4.2%"
+          }
+        },
+        {
+          "weekday": "周一",
+          "hour": 23,
+          "share": {
+            "value": 3.3,
+            "unit": "%",
+            "display": "3.3%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 0,
+          "share": {
+            "value": 2.2,
+            "unit": "%",
+            "display": "2.2%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 1,
+          "share": {
+            "value": 1.7,
+            "unit": "%",
+            "display": "1.7%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 2,
+          "share": {
+            "value": 1.5,
+            "unit": "%",
+            "display": "1.5%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 3,
+          "share": {
+            "value": 1.4,
+            "unit": "%",
+            "display": "1.4%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 4,
+          "share": {
+            "value": 1.3,
+            "unit": "%",
+            "display": "1.3%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 5,
+          "share": {
+            "value": 1.3,
+            "unit": "%",
+            "display": "1.3%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 6,
+          "share": {
+            "value": 1.4,
+            "unit": "%",
+            "display": "1.4%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 7,
+          "share": {
+            "value": 2.0,
+            "unit": "%",
+            "display": "2.0%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 8,
+          "share": {
+            "value": 3.9,
+            "unit": "%",
+            "display": "3.9%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 9,
+          "share": {
+            "value": 6.0,
+            "unit": "%",
+            "display": "6.0%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 10,
+          "share": {
+            "value": 6.9,
+            "unit": "%",
+            "display": "6.9%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 11,
+          "share": {
+            "value": 6.7,
+            "unit": "%",
+            "display": "6.7%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 12,
+          "share": {
+            "value": 4.1,
+            "unit": "%",
+            "display": "4.1%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 13,
+          "share": {
+            "value": 4.1,
+            "unit": "%",
+            "display": "4.1%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 14,
+          "share": {
+            "value": 6.2,
+            "unit": "%",
+            "display": "6.2%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 15,
+          "share": {
+            "value": 7.2,
+            "unit": "%",
+            "display": "7.2%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 16,
+          "share": {
+            "value": 7.1,
+            "unit": "%",
+            "display": "7.1%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 17,
+          "share": {
+            "value": 6.9,
+            "unit": "%",
+            "display": "6.9%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 18,
+          "share": {
+            "value": 5.9,
+            "unit": "%",
+            "display": "5.9%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 19,
+          "share": {
+            "value": 4.9,
+            "unit": "%",
+            "display": "4.9%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 20,
+          "share": {
+            "value": 5.1,
+            "unit": "%",
+            "display": "5.1%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 21,
+          "share": {
+            "value": 4.7,
+            "unit": "%",
+            "display": "4.7%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 22,
+          "share": {
+            "value": 4.2,
+            "unit": "%",
+            "display": "4.2%"
+          }
+        },
+        {
+          "weekday": "周二",
+          "hour": 23,
+          "share": {
+            "value": 3.3,
+            "unit": "%",
+            "display": "3.3%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 0,
+          "share": {
+            "value": 2.3,
+            "unit": "%",
+            "display": "2.3%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 1,
+          "share": {
+            "value": 1.7,
+            "unit": "%",
+            "display": "1.7%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 2,
+          "share": {
+            "value": 1.5,
+            "unit": "%",
+            "display": "1.5%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 3,
+          "share": {
+            "value": 1.3,
+            "unit": "%",
+            "display": "1.3%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 4,
+          "share": {
+            "value": 1.2,
+            "unit": "%",
+            "display": "1.2%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 5,
+          "share": {
+            "value": 1.2,
+            "unit": "%",
+            "display": "1.2%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 6,
+          "share": {
+            "value": 1.3,
+            "unit": "%",
+            "display": "1.3%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 7,
+          "share": {
+            "value": 2.0,
+            "unit": "%",
+            "display": "2.0%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 8,
+          "share": {
+            "value": 4.1,
+            "unit": "%",
+            "display": "4.1%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 9,
+          "share": {
+            "value": 6.3,
+            "unit": "%",
+            "display": "6.3%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 10,
+          "share": {
+            "value": 7.1,
+            "unit": "%",
+            "display": "7.1%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 11,
+          "share": {
+            "value": 7.0,
+            "unit": "%",
+            "display": "7.0%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 12,
+          "share": {
+            "value": 4.4,
+            "unit": "%",
+            "display": "4.4%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 13,
+          "share": {
+            "value": 4.2,
+            "unit": "%",
+            "display": "4.2%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 14,
+          "share": {
+            "value": 6.2,
+            "unit": "%",
+            "display": "6.2%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 15,
+          "share": {
+            "value": 7.1,
+            "unit": "%",
+            "display": "7.1%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 16,
+          "share": {
+            "value": 6.9,
+            "unit": "%",
+            "display": "6.9%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 17,
+          "share": {
+            "value": 6.7,
+            "unit": "%",
+            "display": "6.7%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 18,
+          "share": {
+            "value": 5.7,
+            "unit": "%",
+            "display": "5.7%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 19,
+          "share": {
+            "value": 4.9,
+            "unit": "%",
+            "display": "4.9%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 20,
+          "share": {
+            "value": 4.9,
+            "unit": "%",
+            "display": "4.9%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 21,
+          "share": {
+            "value": 4.6,
+            "unit": "%",
+            "display": "4.6%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 22,
+          "share": {
+            "value": 4.1,
+            "unit": "%",
+            "display": "4.1%"
+          }
+        },
+        {
+          "weekday": "周三",
+          "hour": 23,
+          "share": {
+            "value": 3.3,
+            "unit": "%",
+            "display": "3.3%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 0,
+          "share": {
+            "value": 2.4,
+            "unit": "%",
+            "display": "2.4%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 1,
+          "share": {
+            "value": 1.8,
+            "unit": "%",
+            "display": "1.8%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 2,
+          "share": {
+            "value": 1.5,
+            "unit": "%",
+            "display": "1.5%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 3,
+          "share": {
+            "value": 1.4,
+            "unit": "%",
+            "display": "1.4%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 4,
+          "share": {
+            "value": 1.2,
+            "unit": "%",
+            "display": "1.2%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 5,
+          "share": {
+            "value": 1.2,
+            "unit": "%",
+            "display": "1.2%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 6,
+          "share": {
+            "value": 1.3,
+            "unit": "%",
+            "display": "1.3%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 7,
+          "share": {
+            "value": 2.0,
+            "unit": "%",
+            "display": "2.0%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 8,
+          "share": {
+            "value": 4.2,
+            "unit": "%",
+            "display": "4.2%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 9,
+          "share": {
+            "value": 6.2,
+            "unit": "%",
+            "display": "6.2%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 10,
+          "share": {
+            "value": 6.9,
+            "unit": "%",
+            "display": "6.9%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 11,
+          "share": {
+            "value": 6.7,
+            "unit": "%",
+            "display": "6.7%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 12,
+          "share": {
+            "value": 4.2,
+            "unit": "%",
+            "display": "4.2%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 13,
+          "share": {
+            "value": 4.1,
+            "unit": "%",
+            "display": "4.1%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 14,
+          "share": {
+            "value": 6.1,
+            "unit": "%",
+            "display": "6.1%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 15,
+          "share": {
+            "value": 7.0,
+            "unit": "%",
+            "display": "7.0%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 16,
+          "share": {
+            "value": 7.0,
+            "unit": "%",
+            "display": "7.0%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 17,
+          "share": {
+            "value": 6.7,
+            "unit": "%",
+            "display": "6.7%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 18,
+          "share": {
+            "value": 5.8,
+            "unit": "%",
+            "display": "5.8%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 19,
+          "share": {
+            "value": 4.9,
+            "unit": "%",
+            "display": "4.9%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 20,
+          "share": {
+            "value": 5.0,
+            "unit": "%",
+            "display": "5.0%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 21,
+          "share": {
+            "value": 4.7,
+            "unit": "%",
+            "display": "4.7%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 22,
+          "share": {
+            "value": 4.2,
+            "unit": "%",
+            "display": "4.2%"
+          }
+        },
+        {
+          "weekday": "周四",
+          "hour": 23,
+          "share": {
+            "value": 3.5,
+            "unit": "%",
+            "display": "3.5%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 0,
+          "share": {
+            "value": 2.4,
+            "unit": "%",
+            "display": "2.4%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 1,
+          "share": {
+            "value": 1.8,
+            "unit": "%",
+            "display": "1.8%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 2,
+          "share": {
+            "value": 1.5,
+            "unit": "%",
+            "display": "1.5%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 3,
+          "share": {
+            "value": 1.3,
+            "unit": "%",
+            "display": "1.3%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 4,
+          "share": {
+            "value": 1.2,
+            "unit": "%",
+            "display": "1.2%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 5,
+          "share": {
+            "value": 1.2,
+            "unit": "%",
+            "display": "1.2%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 6,
+          "share": {
+            "value": 1.3,
+            "unit": "%",
+            "display": "1.3%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 7,
+          "share": {
+            "value": 2.1,
+            "unit": "%",
+            "display": "2.1%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 8,
+          "share": {
+            "value": 4.2,
+            "unit": "%",
+            "display": "4.2%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 9,
+          "share": {
+            "value": 6.1,
+            "unit": "%",
+            "display": "6.1%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 10,
+          "share": {
+            "value": 6.8,
+            "unit": "%",
+            "display": "6.8%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 11,
+          "share": {
+            "value": 6.6,
+            "unit": "%",
+            "display": "6.6%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 12,
+          "share": {
+            "value": 4.2,
+            "unit": "%",
+            "display": "4.2%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 13,
+          "share": {
+            "value": 4.2,
+            "unit": "%",
+            "display": "4.2%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 14,
+          "share": {
+            "value": 6.3,
+            "unit": "%",
+            "display": "6.3%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 15,
+          "share": {
+            "value": 7.6,
+            "unit": "%",
+            "display": "7.6%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 16,
+          "share": {
+            "value": 7.4,
+            "unit": "%",
+            "display": "7.4%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 17,
+          "share": {
+            "value": 7.1,
+            "unit": "%",
+            "display": "7.1%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 18,
+          "share": {
+            "value": 5.7,
+            "unit": "%",
+            "display": "5.7%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 19,
+          "share": {
+            "value": 4.3,
+            "unit": "%",
+            "display": "4.3%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 20,
+          "share": {
+            "value": 4.6,
+            "unit": "%",
+            "display": "4.6%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 21,
+          "share": {
+            "value": 4.6,
+            "unit": "%",
+            "display": "4.6%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 22,
+          "share": {
+            "value": 4.3,
+            "unit": "%",
+            "display": "4.3%"
+          }
+        },
+        {
+          "weekday": "周五",
+          "hour": 23,
+          "share": {
+            "value": 3.3,
+            "unit": "%",
+            "display": "3.3%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 0,
+          "share": {
+            "value": 3.4,
+            "unit": "%",
+            "display": "3.4%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 1,
+          "share": {
+            "value": 2.4,
+            "unit": "%",
+            "display": "2.4%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 2,
+          "share": {
+            "value": 2.1,
+            "unit": "%",
+            "display": "2.1%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 3,
+          "share": {
+            "value": 1.9,
+            "unit": "%",
+            "display": "1.9%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 4,
+          "share": {
+            "value": 1.7,
+            "unit": "%",
+            "display": "1.7%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 5,
+          "share": {
+            "value": 1.6,
+            "unit": "%",
+            "display": "1.6%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 6,
+          "share": {
+            "value": 1.9,
+            "unit": "%",
+            "display": "1.9%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 7,
+          "share": {
+            "value": 3.0,
+            "unit": "%",
+            "display": "3.0%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 8,
+          "share": {
+            "value": 5.2,
+            "unit": "%",
+            "display": "5.2%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 9,
+          "share": {
+            "value": 6.5,
+            "unit": "%",
+            "display": "6.5%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 10,
+          "share": {
+            "value": 6.1,
+            "unit": "%",
+            "display": "6.1%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 11,
+          "share": {
+            "value": 6.0,
+            "unit": "%",
+            "display": "6.0%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 12,
+          "share": {
+            "value": 4.6,
+            "unit": "%",
+            "display": "4.6%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 13,
+          "share": {
+            "value": 3.5,
+            "unit": "%",
+            "display": "3.5%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 14,
+          "share": {
+            "value": 4.4,
+            "unit": "%",
+            "display": "4.4%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 15,
+          "share": {
+            "value": 5.6,
+            "unit": "%",
+            "display": "5.6%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 16,
+          "share": {
+            "value": 5.5,
+            "unit": "%",
+            "display": "5.5%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 17,
+          "share": {
+            "value": 5.4,
+            "unit": "%",
+            "display": "5.4%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 18,
+          "share": {
+            "value": 4.9,
+            "unit": "%",
+            "display": "4.9%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 19,
+          "share": {
+            "value": 4.4,
+            "unit": "%",
+            "display": "4.4%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 20,
+          "share": {
+            "value": 5.2,
+            "unit": "%",
+            "display": "5.2%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 21,
+          "share": {
+            "value": 5.6,
+            "unit": "%",
+            "display": "5.6%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 22,
+          "share": {
+            "value": 5.2,
+            "unit": "%",
+            "display": "5.2%"
+          }
+        },
+        {
+          "weekday": "周六",
+          "hour": 23,
+          "share": {
+            "value": 4.1,
+            "unit": "%",
+            "display": "4.1%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 0,
+          "share": {
+            "value": 3.4,
+            "unit": "%",
+            "display": "3.4%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 1,
+          "share": {
+            "value": 2.7,
+            "unit": "%",
+            "display": "2.7%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 2,
+          "share": {
+            "value": 2.4,
+            "unit": "%",
+            "display": "2.4%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 3,
+          "share": {
+            "value": 2.2,
+            "unit": "%",
+            "display": "2.2%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 4,
+          "share": {
+            "value": 2.0,
+            "unit": "%",
+            "display": "2.0%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 5,
+          "share": {
+            "value": 1.9,
+            "unit": "%",
+            "display": "1.9%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 6,
+          "share": {
+            "value": 2.2,
+            "unit": "%",
+            "display": "2.2%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 7,
+          "share": {
+            "value": 3.3,
+            "unit": "%",
+            "display": "3.3%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 8,
+          "share": {
+            "value": 4.7,
+            "unit": "%",
+            "display": "4.7%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 9,
+          "share": {
+            "value": 5.0,
+            "unit": "%",
+            "display": "5.0%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 10,
+          "share": {
+            "value": 4.8,
+            "unit": "%",
+            "display": "4.8%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 11,
+          "share": {
+            "value": 4.9,
+            "unit": "%",
+            "display": "4.9%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 12,
+          "share": {
+            "value": 4.3,
+            "unit": "%",
+            "display": "4.3%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 13,
+          "share": {
+            "value": 3.8,
+            "unit": "%",
+            "display": "3.8%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 14,
+          "share": {
+            "value": 4.0,
+            "unit": "%",
+            "display": "4.0%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 15,
+          "share": {
+            "value": 4.7,
+            "unit": "%",
+            "display": "4.7%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 16,
+          "share": {
+            "value": 4.8,
+            "unit": "%",
+            "display": "4.8%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 17,
+          "share": {
+            "value": 4.7,
+            "unit": "%",
+            "display": "4.7%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 18,
+          "share": {
+            "value": 4.9,
+            "unit": "%",
+            "display": "4.9%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 19,
+          "share": {
+            "value": 5.1,
+            "unit": "%",
+            "display": "5.1%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 20,
+          "share": {
+            "value": 6.2,
+            "unit": "%",
+            "display": "6.2%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 21,
+          "share": {
+            "value": 6.5,
+            "unit": "%",
+            "display": "6.5%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 22,
+          "share": {
+            "value": 6.2,
+            "unit": "%",
+            "display": "6.2%"
+          }
+        },
+        {
+          "weekday": "周日",
+          "hour": 23,
+          "share": {
+            "value": 5.0,
+            "unit": "%",
+            "display": "5.0%"
+          }
+        }
+      ],
+      "note": "峰值多出现在 15 时、10 时、16 时，谷值多出现在 5 时；单小时占比最高为 周五 15 时（7.6%）。"
+    },
+    "models_per_user": {
+      "title": "用户使用模型数量",
+      "definition": "各档占比 = 100% × 该档用户数 ÷ 本期有 Token 用量的去重用户数。每家用户仅计入有 Token 用量的模型；同一已识别型号合并计数，未识别名称不统一合并为一个模型。",
+      "rows": [
+        {
+          "label": "1 个",
+          "share": {
+            "value": 15.4,
+            "unit": "%",
+            "display": "15.4%"
+          }
+        },
+        {
+          "label": "2 个",
+          "share": {
+            "value": 8.5,
+            "unit": "%",
+            "display": "8.5%"
+          }
+        },
+        {
+          "label": "3–4 个",
+          "share": {
+            "value": 13.9,
+            "unit": "%",
+            "display": "13.9%"
+          }
+        },
+        {
+          "label": "5–9 个",
+          "share": {
+            "value": 19.3,
+            "unit": "%",
+            "display": "19.3%"
+          }
+        },
+        {
+          "label": "≥ 10 个",
+          "share": {
+            "value": 43.0,
+            "unit": "%",
+            "display": "43.0%"
+          }
+        }
+      ],
+      "multiple_model_user_share": {
+        "value": 84.6,
+        "unit": "%",
+        "display": "84.6%"
+      },
+      "average_models_per_user": {
+        "value": 14.37,
+        "unit": "个",
+        "display": "14.37"
+      }
+    },
+    "input_length_request_share": {
+      "title": "输入长度 · 请求数占比",
+      "definition": "各档占比 = 100% × 该档请求数 ÷ 全部已记录输入长度的请求数。输入长度为单次请求的输入 Token 数，1K = 1024 Token。",
+      "rows": [
+        {
+          "label": "< 1K",
+          "share": {
+            "value": 32.0,
+            "unit": "%",
+            "display": "32.0%"
+          }
+        },
+        {
+          "label": "1K–<4K",
+          "share": {
+            "value": 42.5,
+            "unit": "%",
+            "display": "42.5%"
+          }
+        },
+        {
+          "label": "4K–<32K",
+          "share": {
+            "value": 21.4,
+            "unit": "%",
+            "display": "21.4%"
+          }
+        },
+        {
+          "label": "≥ 32K",
+          "share": {
+            "value": 4.1,
+            "unit": "%",
+            "display": "4.1%"
+          }
+        }
+      ]
+    },
+    "input_length_token_share": {
+      "title": "输入长度 · Token 占比",
+      "definition": "各档占比 = 100% × 该档 Token 总量 ÷ 全部已记录输入长度的请求对应的 Token 总量。分档与「输入长度 · 请求数占比」一致。",
+      "rows": [
+        {
+          "label": "< 1K",
+          "share": {
+            "value": 6.3,
+            "unit": "%",
+            "display": "6.3%"
+          }
+        },
+        {
+          "label": "1K–<4K",
+          "share": {
+            "value": 11.8,
+            "unit": "%",
+            "display": "11.8%"
+          }
+        },
+        {
+          "label": "4K–<32K",
+          "share": {
+            "value": 18.0,
+            "unit": "%",
+            "display": "18.0%"
+          }
+        },
+        {
+          "label": "≥ 32K",
+          "share": {
+            "value": 64.0,
+            "unit": "%",
+            "display": "64.0%"
+          }
+        }
+      ]
+    },
+    "dialogue_depth": {
+      "title": "对话深度分布",
+      "definition": "按单次请求携带的用户消息条数分档，各档占比 = 100% × 该档对应请求的总 Token（包含缓存 Token）÷ 有效样本对应请求的总 Token（包含缓存 Token）。仅统计已记录且至少含1条用户消息的有效请求；分档不代表会话轮数。",
+      "rows": [
+        {
+          "label": "1 条",
+          "share": {
+            "value": 31.8,
+            "unit": "%",
+            "display": "31.8%"
+          }
+        },
+        {
+          "label": "2–3 条",
+          "share": {
+            "value": 16.6,
+            "unit": "%",
+            "display": "16.6%"
+          }
+        },
+        {
+          "label": "4–9 条",
+          "share": {
+            "value": 21.8,
+            "unit": "%",
+            "display": "21.8%"
+          }
+        },
+        {
+          "label": "≥ 10 条",
+          "share": {
+            "value": 29.8,
+            "unit": "%",
+            "display": "29.8%"
+          }
+        }
+      ],
+      "average": {
+        "value": 4.13,
+        "unit": "条",
+        "display": "4.13 条"
+      },
+      "average_definition": "每次调用时，大模型收到的用户输入平均有多少条，包括携带的历史消息，部分工具结果也可能计入用户消息，不完全代表一个完整会话聊了多少轮。仅统计已记录且至少含1条用户消息的有效请求。"
+    },
+    "non_success": {
+      "title": "非成功调用的原因",
+      "definition": "非成功调用占比 = 100% × 样本内非成功模型请求数 ÷ 样本内模型请求总数。该比例不代表全部网关 HTTP 请求的统计，也不等同于网关故障率。各类原因占比 = 100% × 该类非成功请求数 ÷ 同一样本内非成功请求总数。下游连接中断：客户端在响应结束前断开连接；上游返回错误：错误响应由上游服务返回；用户配置限流：命中用户配置的限流策略；其他异常：路由、连接、超时、协议与响应传输等过程异常，以及信息不足无法归类的请求。",
+      "rows": [
+        {
+          "label": "上游返回错误",
+          "share": {
+            "value": 34.0,
+            "unit": "%",
+            "display": "34.0%"
+          }
+        },
+        {
+          "label": "其他异常",
+          "share": {
+            "value": 30.0,
+            "unit": "%",
+            "display": "30.0%"
+          }
+        },
+        {
+          "label": "下游连接中断",
+          "share": {
+            "value": 26.0,
+            "unit": "%",
+            "display": "26.0%"
+          }
+        },
+        {
+          "label": "用户配置限流",
+          "share": {
+            "value": 10.0,
+            "unit": "%",
+            "display": "10.0%"
+          }
+        }
+      ],
+      "non_success_share": {
+        "value": 4.0,
+        "unit": "%",
+        "display": "4.0%"
+      }
+    }
+  },
+  "period": "2026-11"
+}
